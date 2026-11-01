@@ -36,7 +36,7 @@ require_once 'functions.php';
 	{
 		?>
 		<div class="notice notice-error">
-			<p><?php esc_html_e('WordPress Plugin Boilerplate: Please enable ACF plugin!', 'wordpress-boilerplate-plugin'); ?></p>
+			<p><?php esc_html_e('WordPressBoilerplatePlugin: Please enable ACF plugin!', 'wordpress-boilerplate-plugin'); ?></p>
 		</div>
 		<?php
 	});
@@ -56,9 +56,9 @@ $core = $fdwpbpContainer->make(Core::class);
  *
  * @global	Container	$fdwpbpContainer
  *
- * @return	Core
+ * @return	Core|null
  */
-function FDWPBP()
+function FDWPBP(): Core|null
 {
 	global $fdwpbpContainer;
 	if (!$fdwpbpContainer) return null; // Happens only when activating the plugin

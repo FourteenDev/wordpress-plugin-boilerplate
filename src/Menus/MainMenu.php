@@ -6,7 +6,8 @@ class MainMenu extends Base
 {
 	protected string $menuSlug = FDWPBP_MENUS_SLUG . '_settings';
 
-	public function __construct()
+	// Uncomment if you want to add hooks or initialize variables
+	/*public function __construct()
 	{
 		parent::__construct();
 
@@ -15,7 +16,7 @@ class MainMenu extends Base
 
 		// Uncomment if you want to sanitize a specific field before saving (Or use `fdwpbp_before_validate_settings` filter to access all input values)
 		// add_filter('fdwpbp_validate_input_example_field', [$this, 'sanitizeExampleField']);
-	}
+	}*/
 
 	/**
 	 * Adds the submenu.
