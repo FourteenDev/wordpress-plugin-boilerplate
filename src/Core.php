@@ -4,7 +4,7 @@ namespace WordPressBoilerplatePlugin;
 
 use WordPressBoilerplatePlugin\Services\Logging\Logger;
 use WordPressBoilerplatePlugin\Services\NoticeManager;
-use WordPressBoilerplatePlugin\Shortcodes\ShortcodeManager;
+use WordPressBoilerplatePlugin\Shortcodes\ShortcodesManager;
 
 class Core
 {
@@ -77,7 +77,7 @@ class Core
 		$this->container->singleton(Model::class);
 		$this->container->singleton(Asset::class);
 		$this->container->singleton(Menu::class);
-		$this->container->singleton(ShortcodeManager::class);
+		$this->container->singleton(ShortcodesManager::class);
 		$this->container->singleton(Service::class);
 		$this->container->singleton(View::class);
 	}
@@ -97,7 +97,7 @@ class Core
 		{
 			$this->container->make(Menu::class);
 		} else {
-			$this->container->make(ShortcodeManager::class);
+			$this->container->make(ShortcodesManager::class);
 		}
 
 		$this->container->make(Service::class);
