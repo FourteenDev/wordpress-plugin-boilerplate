@@ -2,6 +2,7 @@
 
 namespace WordPressBoilerplatePlugin;
 
+use WordPressBoilerplatePlugin\PostTypes\PostTypesManager;
 use WordPressBoilerplatePlugin\Services\Logging\Logger;
 use WordPressBoilerplatePlugin\Services\NoticeManager;
 use WordPressBoilerplatePlugin\Shortcodes\ShortcodesManager;
@@ -78,6 +79,7 @@ class Core
 		$this->container->singleton(Asset::class);
 		$this->container->singleton(Menu::class);
 		$this->container->singleton(ShortcodesManager::class);
+		$this->container->singleton(PostTypesManager::class);
 		$this->container->singleton(Service::class);
 		$this->container->singleton(View::class);
 	}
@@ -100,6 +102,7 @@ class Core
 			$this->container->make(ShortcodesManager::class);
 		}
 
+		$this->container->make(PostTypesManager::class);
 		$this->container->make(Service::class);
 
 		\add_action('init', [$this, 'i18n'], 1);
