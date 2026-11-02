@@ -11,6 +11,21 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 ### Fixed
 ### Security
 
+## [v3.4.0] - 2026-11-02
+### ❗ BREAKING ❗
+- Changed the main `FDWPBP()` method's name to lowercase (`fdwpbp()`).
+- Completely rewritten the models and database classes.
+- Replaced most of the underlines (`_`) in `fdwpbp` hook names with slashes (`/`).
+### Added
+- Added `PostTypesManager` class.
+- Added `isBool` parameter to core `option()` method.
+### Changed
+- Renamed `ShortcodeManager` class to `ShortcodesManager`.
+- Improved `ShortcodesManager` to also check subfolders of `src/Shortcodes`.
+- Renamed `log()` method in `Core` class to `logger()`.
+### Fixed
+- Fixed `registerEditAcfJsonPath()` method in `Menu` class.
+
 ## [v3.3.0] - 2026-08-12
 ### Added
 - Enqueued JavaScript asset files dynamically based on post type.
@@ -96,7 +111,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - Made settings and menus much more dynamic.
 - Made default tab selection more dynamic.
 
-[Unreleased]: https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate/compare/v3.3.0...main
+[Unreleased]: https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate/compare/v3.4.0...main
+[v3.4.0]: https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate/releases/tag/v3.4.0
 [v3.3.0]: https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate/releases/tag/v3.3.0
 [v3.2.0]: https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate/releases/tag/v3.2.0
 [v3.1.0]: https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate/releases/tag/v3.1.0
