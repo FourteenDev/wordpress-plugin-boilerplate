@@ -47,7 +47,7 @@ class Asset
 			'ajaxUrl'  => admin_url('admin-ajax.php'),
 			'nonce'    => wp_create_nonce('fdwpbp_nonce'),
 			// How to use checkbox options in JavaScript
-			'checkbox' => json_encode(filter_var(FDWPBP()->option('test_checkbox_field', true), FILTER_VALIDATE_BOOLEAN)),
+			'checkbox' => json_encode(FDWPBP()->option('test_checkbox_field', true, true)),
 			'strings'  => [
 				'stringOne' => __('String 1', 'wordpress-boilerplate-plugin'),
 				// translators: %d: Test string number.
