@@ -12,10 +12,10 @@ class MainMenu extends Base
 		parent::__construct();
 
 		// Uncomment if you want to change select options programmatically
-		// add_filter('fdwpbp_menus_main_fields', [$this, 'populateSelectValues']);
+		// add_filter('fdwpbp/menus/main/fields', [$this, 'populateSelectValues']);
 
-		// Uncomment if you want to sanitize a specific field before saving (Or use `fdwpbp_before_validate_settings` filter to access all input values)
-		// add_filter('fdwpbp_validate_input_example_field', [$this, 'sanitizeExampleField']);
+		// Uncomment if you want to sanitize a specific field before saving (Or use `fdwpbp/menus/before_validate_settings` filter to access all input values)
+		// add_filter('fdwpbp/menus/validate_input_example_field', [$this, 'sanitizeExampleField']);
 	}*/
 
 	/**
@@ -25,7 +25,7 @@ class MainMenu extends Base
 	 *
 	 * @return	array
 	 *
-	 * @hooked	filter: `fdwpbp_menus_submenus` - 10
+	 * @hooked	filter: `fdwpbp/menus/submenus` - 10
 	 */
 	public function addSubmenu(array $submenus): array
 	{
@@ -46,7 +46,7 @@ class MainMenu extends Base
 	 */
 	public function getTabs(): array
 	{
-		return apply_filters('fdwpbp_menus_main_tabs', [
+		return apply_filters('fdwpbp/menus/main/tabs', [
 			'general' => esc_html__('General Settings', 'wordpress-boilerplate-plugin'),
 			'second'  => esc_html__('Second Tab', 'wordpress-boilerplate-plugin'),
 		]);
@@ -59,7 +59,7 @@ class MainMenu extends Base
 	 */
 	public function getFields(): array
 	{
-		return apply_filters('fdwpbp_menus_main_fields', [
+		return apply_filters('fdwpbp/menus/main/fields', [
 			'example_field'       => [
 				'id'      => 'example_field',
 				'label'   => esc_html__('Example Field', 'wordpress-boilerplate-plugin'),
@@ -109,7 +109,7 @@ class MainMenu extends Base
 				'type'    => 'select',
 				'args'    => [
 					'options'  => [
-						// Either keep the options empty here and populate them using the `fdwpbp_menus_main_fields` filter like below
+						// Either keep the options empty here and populate them using the `fdwpbp/menus/main/fields` filter like below
 						// '' => '',
 
 						// Or add options manually yourself
@@ -129,7 +129,7 @@ class MainMenu extends Base
 	 *
 	 * @return	array
 	 *
-	 * @hooked	filter: `fdwpbp_menus_main_fields` - 10
+	 * @hooked	filter: `fdwpbp/menus/main/fields` - 10
 	 */
 	public function populateSelectValues(array $fields): array
 	{
@@ -149,7 +149,7 @@ class MainMenu extends Base
 	 *
 	 * @return	string				Sanitized value.
 	 *
-	 * @hooked	filter: `fdwpbp_validate_input_example_field` - 10
+	 * @hooked	filter: `fdwpbp/menus/validate_input_example_field` - 10
 	 */
 	public function sanitizeExampleField(array $value): string
 	{

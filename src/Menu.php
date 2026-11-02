@@ -59,7 +59,7 @@ class Menu
 		);
 
 		$position = 0;
-		foreach (apply_filters('fdwpbp_menus_submenus', []) as $slug => $submenu)
+		foreach (apply_filters('fdwpbp/menus/submenus', []) as $slug => $submenu)
 		{
 			if (empty($submenu)) continue;
 

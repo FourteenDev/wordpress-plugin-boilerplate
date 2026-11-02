@@ -13,7 +13,7 @@ class SecondMenu extends Base
 	 *
 	 * @return	array
 	 *
-	 * @hooked	filter: `fdwpbp_menus_submenus` - 10
+	 * @hooked	filter: `fdwpbp/menus/submenus` - 10
 	 */
 	public function addSubmenu(array $submenus): array
 	{
