@@ -13,7 +13,7 @@ class ExampleModel extends Base
 	 *
 	 * @param	Model	$queryBuilder	Query builder instance.
 	 *
-	 * @example	`$exampleModel = new ExampleModel(FDWPBP()->model());`
+	 * @example	`$exampleModel = new ExampleModel(fdwpbp()->model());`
 	 */
 	public function __construct(Model $queryBuilder)
 	{

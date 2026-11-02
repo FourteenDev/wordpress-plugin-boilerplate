@@ -34,6 +34,6 @@ class CustomMenu extends Base
 	 */
 	public function displayContent(): void
 	{
-		FDWPBP()->view('admin.menus.custom-menu', ['test' => 'Test']);
+		fdwpbp()->view('admin.menus.custom-menu', ['test' => 'Test']);
 	}
 }

@@ -103,7 +103,7 @@ class Menu
 	 */
 	public function registerEditAcfJsonPath($paths): string|array
 	{
-		$newPath = FDWPBP()->dir('acf-json');
+		$newPath = fdwpbp()->dir('acf-json');
 		if (!file_exists($newPath))
 			mkdir($newPath, 0755, true);
 

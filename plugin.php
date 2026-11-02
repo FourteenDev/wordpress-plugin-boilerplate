@@ -58,11 +58,11 @@ $core = $fdwpbpContainer->make(Core::class);
  *
  * @return	Core|null
  */
-function FDWPBP(): Core|null
+function fdwpbp(): Core|null
 {
 	global $fdwpbpContainer;
 	if (!$fdwpbpContainer) return null; // Happens only when activating the plugin
 
 	return $fdwpbpContainer->make(Core::class);
 }
-FDWPBP();
+fdwpbp();

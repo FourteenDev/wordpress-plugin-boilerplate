@@ -22,9 +22,9 @@ class Asset
 	public function enqueueAdminScripts($hookSuffix): void
 	{
 		// if (strpos($hookSuffix, FDWPBP_MENUS_SLUG) !== false)
-		wp_enqueue_style('fdwpbp_admin', FDWPBP()->url('assets/admin/css/admin.css'), [], FDWPBP_VERSION);
+		wp_enqueue_style('fdwpbp_admin', fdwpbp()->url('assets/admin/css/admin.css'), [], FDWPBP_VERSION);
 
-		wp_enqueue_script('fdwpbp_admin', FDWPBP()->url('assets/admin/js/admin.js'), ['jquery'], FDWPBP_VERSION, true);
+		wp_enqueue_script('fdwpbp_admin', fdwpbp()->url('assets/admin/js/admin.js'), ['jquery'], FDWPBP_VERSION, true);
 	}
 
 	/**
@@ -38,16 +38,16 @@ class Asset
 	 */
 	public function enqueuePublicScripts(): void
 	{
-		wp_enqueue_style('fdwpbp_public', FDWPBP()->url('assets/public/css/public.css'), [], FDWPBP_VERSION);
+		wp_enqueue_style('fdwpbp_public', fdwpbp()->url('assets/public/css/public.css'), [], FDWPBP_VERSION);
 
-		wp_enqueue_script('fdwpbp_public', FDWPBP()->url('assets/public/js/public.js'), ['jquery'], FDWPBP_VERSION, true);
+		wp_enqueue_script('fdwpbp_public', fdwpbp()->url('assets/public/js/public.js'), ['jquery'], FDWPBP_VERSION, true);
 
 		// Localized data
 		$fdwpbpData = [
 			'ajaxUrl'  => admin_url('admin-ajax.php'),
 			'nonce'    => wp_create_nonce('fdwpbp_nonce'),
 			// How to use checkbox options in JavaScript
-			'checkbox' => json_encode(FDWPBP()->option('test_checkbox_field', true, true)),
+			'checkbox' => json_encode(fdwpbp()->option('test_checkbox_field', true, true)),
 			'strings'  => [
 				'stringOne' => __('String 1', 'wordpress-boilerplate-plugin'),
 				// translators: %d: Test string number.
@@ -61,8 +61,8 @@ class Asset
 		{
 			$postType = sanitize_key($post->post_type);
 
-			if (file_exists(FDWPBP()->dir("assets/public/js/public-$postType.js")))
-				wp_enqueue_script("fdwpbp_public_$postType", FDWPBP()->url("assets/public/js/public-$postType.js"), ['jquery'], FDWPBP_VERSION, true);
+			if (file_exists(fdwpbp()->dir("assets/public/js/public-$postType.js")))
+				wp_enqueue_script("fdwpbp_public_$postType", fdwpbp()->url("assets/public/js/public-$postType.js"), ['jquery'], FDWPBP_VERSION, true);
 
 			$fdwpbpData['postId']   = intval($post->ID);
 			$fdwpbpData['postType'] = $postType;

@@ -164,7 +164,7 @@ abstract class Base
 		$id = !empty($args['id']) ? $args['id'] : '';
 		if (empty($id)) return;
 
-		FDWPBP()->view('admin.settings.fields.input', $this->getSettingsValue($id, $args));
+		fdwpbp()->view('admin.settings.fields.input', $this->getSettingsValue($id, $args));
 	}
 
 	/**
@@ -218,7 +218,7 @@ abstract class Base
 		$id = !empty($args['id']) ? $args['id'] : '';
 		if (empty($id)) return;
 
-		FDWPBP()->view('admin.settings.fields.textarea', $this->getSettingsValue($id, $args));
+		fdwpbp()->view('admin.settings.fields.textarea', $this->getSettingsValue($id, $args));
 	}
 
 	/**
@@ -233,7 +233,7 @@ abstract class Base
 		$id = !empty($args['id']) ? $args['id'] : '';
 		if (empty($id)) return;
 
-		FDWPBP()->view('admin.settings.fields.select', $this->getSettingsValue($id, $args));
+		fdwpbp()->view('admin.settings.fields.select', $this->getSettingsValue($id, $args));
 	}
 
 	/**
@@ -250,7 +250,7 @@ abstract class Base
 	{
 		$default = !empty($args['default']) ? $args['default'] : '';
 
-		$value = isset($args['value']) ? $args['value'] : FDWPBP()->option($key);
+		$value = isset($args['value']) ? $args['value'] : fdwpbp()->option($key);
 		if ($value === null) $value = $default;
 
 		return array_merge($args, [
@@ -280,6 +280,6 @@ abstract class Base
 			'activeTab' => $activeTab,
 		];
 
-		FDWPBP()->view('admin.settings.wrapper', $args);
+		fdwpbp()->view('admin.settings.wrapper', $args);
 	}
 }

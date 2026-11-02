@@ -46,7 +46,7 @@ class Core
 			$this->setupHooks();
 
 			// $this->logger->info('Plugin initialized successfully');
-			// Or in other classes: FDWPBP()->logger()->info('Text');
+			// Or in other classes: fdwpbp()->logger()->info('Text');
 		} catch (\Exception $e) {
 			$this->handleInitializationError($e);
 		}
@@ -240,7 +240,7 @@ class Core
 	 *
 	 * @return	Logger
 	 *
-	 * @example	`FDWPBP()->logger()->log(\WordPressBoilerplatePlugin\Services\Logging\Logger::ERROR, 'test');`
+	 * @example	`fdwpbp()->logger()->log(\WordPressBoilerplatePlugin\Services\Logging\Logger::ERROR, 'test');`
 	 */
 	public function logger(): Logger
 	{
