@@ -27,6 +27,10 @@ Then, update the header in `plugin.php` with your own information.
 $ composer install
 ```
 
+## API Examples
+
+You can find API endpoints implementation in the [Telegram Bot WordPress Plugin Boilerplate](https://github.com/FourteenDev/telegram-bot-wordpress-plugin-boilerplate) repository.
+
 ## Translating the Plugin
 
 1. Open terminal in the plugin root, and run this command to generate the POT file with WP-CLI:
