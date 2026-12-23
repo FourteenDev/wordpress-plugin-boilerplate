@@ -4,7 +4,7 @@
  * Plugin Name:       WordPress Plugin Boilerplate
  * Plugin URI:        https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate
  * Description:       A boilerplate plugin for WordPress.
- * Version:           3.4.0
+ * Version:           3.5.0
  * Requires at least: 5.0
  * Requires PHP:      8.0
  * Author:            Fourteen Development
@@ -20,7 +20,7 @@ use WordPressBoilerplatePlugin\Core;
 
 if (!defined('ABSPATH')) return;
 
-define('FDWPBP_VERSION', '3.4.0');
+define('FDWPBP_VERSION', '3.5.0');
 define('FDWPBP_FILE', __FILE__);
 define('FDWPBP_URL', plugin_dir_url(FDWPBP_FILE));
 define('FDWPBP_DIR', plugin_dir_path(FDWPBP_FILE));

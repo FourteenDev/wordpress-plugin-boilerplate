@@ -1,7 +1,7 @@
 === WordPress Plugin Boilerplate ===
 Contributors: FourteenDev, Koorosh14
 Tags: boilerplate, wordpress-plugin, starter
-Stable tag: 3.4.0
+Stable tag: 3.5.0
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 8.0

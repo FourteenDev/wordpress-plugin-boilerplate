@@ -11,6 +11,16 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 ### Fixed
 ### Security
 
+## [v3.5.0] - 2026-12-23
+### Added
+- Added a sample `readme.txt`.
+- Added a sample `uninstall.php`.
+- Added placeholder support for input fields in settings.
+- Added description support for select fields in settings.
+- Added minimum required PHP and WordPress versions to plugin's header comment.
+### Changed
+- Removed the incorrect `@example` tag usages in PHPDocs.
+
 ## [v3.4.0] - 2026-11-02
 ### ❗ BREAKING ❗
 - Changed the main `FDWPBP()` method's name to lowercase (`fdwpbp()`).
@@ -111,7 +121,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - Made settings and menus much more dynamic.
 - Made default tab selection more dynamic.
 
-[Unreleased]: https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate/compare/v3.4.0...main
+[Unreleased]: https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate/compare/v3.5.0...main
+[v3.5.0]: https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate/releases/tag/v3.5.0
 [v3.4.0]: https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate/releases/tag/v3.4.0
 [v3.3.0]: https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate/releases/tag/v3.3.0
 [v3.2.0]: https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate/releases/tag/v3.2.0
