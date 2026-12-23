@@ -238,9 +238,11 @@ class Core
 	/**
 	 * Returns logger instance.
 	 *
-	 * @return	Logger
+	 * How to call this method: `fdwpbp()->logger()->log(\WordPressBoilerplatePlugin\Services\Logging\Logger::ERROR, 'test');`
 	 *
-	 * @example	`fdwpbp()->logger()->log(\WordPressBoilerplatePlugin\Services\Logging\Logger::ERROR, 'test');`
+	 * Or a shorter version: `fdwpbp()->logger()->error('test');`
+	 *
+	 * @return	Logger
 	 */
 	public function logger(): Logger
 	{
