@@ -68,6 +68,7 @@ class MainMenu extends Base
 				'default' => 'Hello',
 				'args'    => [
 					'description' => esc_html__('Example description.', 'wordpress-boilerplate-plugin'),
+					'placeholder' => esc_html__('Placeholder', 'wordpress-boilerplate-plugin'),
 				],
 			],
 			'test_field'          => [
