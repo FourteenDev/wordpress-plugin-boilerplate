@@ -1,16 +1,18 @@
 <?php
 
 /**
- * Plugin Name: WordPress Plugin Boilerplate
- * Plugin URI:  https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate
- * Description: A boilerplate plugin for WordPress.
- * Version:     3.4.0
- * Author:      Fourteen Development
- * Author URI:  https://Fourteen.dev/
- * License:     MIT
- * License URI: https://opensource.org/license/mit/
- * Text Domain: wordpress-boilerplate-plugin
- * Domain Path: /languages
+ * Plugin Name:       WordPress Plugin Boilerplate
+ * Plugin URI:        https://GitHub.com/FourteenDev/wordpress-plugin-boilerplate
+ * Description:       A boilerplate plugin for WordPress.
+ * Version:           3.4.0
+ * Requires at least: 5.0
+ * Requires PHP:      8.0
+ * Author:            Fourteen Development
+ * Author URI:        https://Fourteen.dev/
+ * License:           MIT
+ * License URI:       https://opensource.org/license/mit/
+ * Text Domain:       wordpress-boilerplate-plugin
+ * Domain Path:       /languages
  */
 
 use WordPressBoilerplatePlugin\Container;
